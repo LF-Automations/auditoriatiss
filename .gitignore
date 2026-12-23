@@ -1,0 +1,31 @@
+# Arquivos privados e dados locais — nunca adicione dados reais
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.sqlite*
+*.db
+dados/
+dados-privados/
+private/
+uploads/
+relatorios/
+downloads/
+# Ferramentas e artefatos
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+.pytest_cache/
+test-results/
+playwright-report/
+.DS_Store
+.idea/
+.vscode/
+*.zip
+*.tar
+*.tar.gz

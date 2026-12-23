@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<loteDemonstrativo versao="demo-1.0">
+  <guias>
+    <guia>
+      <numeroGuia>12-1</numeroGuia>
+      <codigoProcedimento>MAT-001</codigoProcedimento>
+      <dataAtendimento>2026-11-30</dataAtendimento>
+      <valor>35.00</valor>
+      <operadora>Alfa Saúde (fictícia)</operadora>
+      <contrato>CL-07</contrato>
+      <formaCobranca>separada</formaCobranca>
+    </guia>
+    <guia>
+      <numeroGuia>12-2</numeroGuia>
+      <codigoProcedimento>MAT-001</codigoProcedimento>
+      <dataAtendimento>2026-12-01</dataAtendimento>
+      <valor>35.00</valor>
+      <operadora>Alfa Saúde (fictícia)</operadora>
+      <contrato>CL-07</contrato>
+      <formaCobranca>separada</formaCobranca>
+    </guia>
+  </guias>
+</loteDemonstrativo>

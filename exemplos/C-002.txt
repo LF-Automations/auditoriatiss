@@ -1,0 +1,14 @@
+COMUNICADO FICTÍCIO • MATERIAL DIDÁTICO
+Documento: C-002
+Operadora: Alfa Saúde (fictícia)
+Contrato: CL-07
+
+À equipe de faturamento da clínica demonstrativa,
+Este comunicado registra a condição de cobrança de um material fictício no contrato CL-07. O lote será conferido segundo a data de atendimento de cada guia. Os códigos deste exemplo são exclusivamente didáticos.
+
+--- PÁGINA ---
+
+Condições para apresentação da conta
+Para atendimentos de 2026-12-01 a 2027-02-28, o item MAT-001 integra o pacote e deve ser revisado se cobrado separadamente. Exceções: nenhuma.
+
+A equipe de faturamento deverá conferir os lançamentos no sistema de origem antes de fechar o lote. A revisão do valor ou do código depende da conferência do responsável.

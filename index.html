@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#143a56"><title>AuditoriaTISS · Conferência de faturamento</title><link rel="stylesheet" href="assets/inicio.css"></head>
+<body><a class="skip" href="#conteudo">Ir para o conteúdo</a><header><div class="bar"><a class="brand" href="./"><i aria-hidden="true"></i>Auditoria<span>TISS</span></a><nav aria-label="Principal"><a href="#arquivo">Arquivos de exemplo</a><a class="navbtn" href="prototipo.html">Abrir ferramenta</a></nav></div></header>
+<main id="conteudo"><section class="hero"><div class="wrap spread"><div class="intro"><p class="over">Faturamento de clínicas</p><h1>A mesma guia.<br>Outra <em>vigência.</em></h1><p class="lead">Uma mudança no contrato pode alterar a forma de cobrar um material. Compare duas datas para descobrir qual comunicado se aplica ao atendimento.</p><a class="primary" href="prototipo.html#memoria">Conferir os comunicados</a><p class="note">Demonstração acadêmica com dados fictícios.</p></div>
+<div class="file"><div class="filetop"><b>Guia de atendimento</b><span>CL-07</span></div><div class="paper"><p class="over">Data do atendimento</p><div class="tabs" role="group" aria-label="Comparar datas"><button type="button" data-date="nov" aria-pressed="false">30 nov. 2026</button><button type="button" data-date="dez" aria-pressed="true">01 dez. 2026</button></div><dl><div><dt>Material</dt><dd>MAT-001</dd></div><div><dt>Forma de cobrança</dt><dd>Separada</dd></div><div><dt>Valor informado</dt><dd>R$ 35,00</dd></div></dl><div class="result" aria-live="polite"><b id="verdict">Revisar cobrança</b><p id="explanation">A partir de dezembro, o material integra o pacote do contrato.</p><a id="source" href="exemplos/C-002.pdf">Ler comunicado C-002 · p. 2</a></div></div></div></div></section>
+<section class="wrap archive"><div><p class="over">Piloto de faturamento</p><h2>O reajuste chegou ao lote?</h2></div><div><p>Confira o primeiro fechamento depois de uma mudança de preço. Veja o valor exportado, o preço do aditivo e os itens que precisam de decisão humana.</p><a class="primary" href="prototipo.html#reajustes">Testar conferência de reajuste</a><p><a href="documentacao/piloto.html">Conhecer o escopo e os limites do piloto</a></p></div></section><section class="wrap archive" id="arquivo"><div><p class="over">Material da demonstração</p><h2>Arquivo de consulta</h2><p>Consulte os documentos fictícios usados na comparação ou baixe o lote para conferir na ferramenta.</p></div><ul><li><a href="exemplos/C-001.pdf"><span>C-001</span><strong>Cobrança separada</strong><small>PDF</small></a></li><li><a href="exemplos/C-002.pdf"><span>C-002</span><strong>Inclusão no pacote</strong><small>PDF</small></a></li><li><a href="exemplos/lote-memoria.xml" download><span>Lote</span><strong>Três guias para conferência</strong><small>XML</small></a></li></ul></section></main><footer><div class="wrap"><b>LF-Automations</b><span>AuditoriaTISS · Demonstração acadêmica v0.1.0</span></div></footer>
+<script>
+const versions = {
+ nov: ['Cobrança compatível','Até o fim de novembro, o comunicado permite cobrar o material separadamente.','C-001'],
+ dez: ['Revisar cobrança','A partir de dezembro, o material integra o pacote do contrato.','C-002']
+};
+document.querySelectorAll('[data-date]').forEach(button => button.addEventListener('click', () => {
+ const date = button.dataset.date;
+ const [label, detail, doc] = versions[date];
+ document.querySelectorAll('[data-date]').forEach(b => b.setAttribute('aria-pressed', String(b === button)));
+ document.querySelector('.result').classList.toggle('compatible', date === 'nov');
+ document.getElementById('verdict').textContent = label;
+ document.getElementById('explanation').textContent = detail;
+ const link = document.getElementById('source');
+ link.href = 'exemplos/' + doc + '.pdf';
+ link.textContent = 'Ler comunicado ' + doc + ' · p. 2';
+}));
+</script></body></html>

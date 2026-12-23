@@ -1,0 +1,2 @@
+# Dependência exclusiva dos testes de navegador, não da aplicação.
+playwright==1.62.0

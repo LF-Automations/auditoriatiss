@@ -1,0 +1,31 @@
+name: Feedback sobre a demonstração
+description: Sugestões ou problemas reproduzíveis com dados sintéticos
+title: "[Feedback] "
+body:
+  - type: markdown
+    attributes:
+      value: "Não compartilhe dados de pacientes, contratos confidenciais, senhas ou arquivos reais. Para segurança, consulte SECURITY.md."
+  - type: dropdown
+    id: area
+    attributes:
+      label: Área da demonstração
+      options:
+        - Reajustes
+        - Memória documental
+        - Guia visual / XML didático
+        - Documentação ou interface
+    validations:
+      required: true
+  - type: textarea
+    id: descricao
+    attributes:
+      label: O que você observou?
+      description: "Descreva o contexto e etapas usando somente dados fictícios."
+    validations:
+      required: true
+  - type: textarea
+    id: esperado
+    attributes:
+      label: O que você esperava?
+    validations:
+      required: false

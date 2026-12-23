@@ -1,0 +1,6 @@
+DOCUMENTO FICTÍCIO — Aditivo DEMO-A03, versão 1, página 1
+Contrato CL-07. Operadora 123456. Prestador 123.
+Procedimento 10101012, tabela 22. Preço fixo por unidade, para fator 1.
+De 01/11/2026 até 30/11/2026: R$ 100,00.
+De 01/12/2026 até 31/12/2026: R$ 110,00.
+Aplica-se pela data de execução. Sem exceções neste exemplo.

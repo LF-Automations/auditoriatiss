@@ -1,0 +1,13 @@
+.mem-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:18px;align-items:start}
+.mem-card{padding:clamp(18px,2vw,30px);background:white;border:1px solid #d6e2e3;border-radius:12px;line-height:1.5;color:#18343d}
+.mem-card h2,.mem-card h3{margin:0 0 10px;color:#173940}.mem-card p{margin:7px 0 16px}
+.mem-card .mem-kicker{color:#176a61;font-size:.74rem;font-weight:750;letter-spacing:.09em;text-transform:uppercase;margin-bottom:6px}
+.mem-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:14px 0}
+.mem-actions input[type=file]{max-width:100%;font-size:12px}.mem-card summary{cursor:pointer;font-weight:600}
+.mem-card details{padding:12px 0;border-top:1px solid #dae6e4}.mem-card pre,.mem-card blockquote{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;background:#f5f8f7;padding:14px;max-height:290px;overflow:auto}.mem-card blockquote{border-left:3px solid #168476;margin:12px 0}
+.mem-card dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:.92rem}.mem-card dt{color:#536b70}.mem-card dd{margin:0;font-weight:650;overflow-wrap:anywhere}
+.mem-card textarea{width:100%;box-sizing:border-box}.mem-check{display:flex;align-items:baseline;gap:8px}
+.mem-card .mem-status{color:#42575c;font-weight:650}.mem-card .mem-status:empty{display:none}
+.mem-timeline{border-left:3px solid #178577;padding:2px 0 4px 16px;margin-top:16px}.mem-timeline strong{display:block;color:#16594f}.mem-card .mem-timeline p{margin:5px 0}
+.mem-audit{margin-top:18px}.mem-highlight{color:#075a50;font-weight:650}
+@media(max-width:850px){.mem-grid{grid-template-columns:1fr}}
